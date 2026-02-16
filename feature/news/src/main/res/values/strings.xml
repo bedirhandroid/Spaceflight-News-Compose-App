@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- News List -->
+    <string name="news_list_title">Uzay Haberleri</string>
+    <string name="news_not_found_title">Haber bulunamadı</string>
+    <string name="news_not_found_description">Henüz haber yok. Daha sonra tekrar deneyin.</string>
+
+    <!-- News Detail -->
+    <string name="news_detail_title">Haber Detayı</string>
+    <string name="news_load_error">Haber yüklenemedi</string>
+    <string name="read_full_article">Haberin Tamamını Oku</string>
+    <string name="share_article">Haberi paylaş</string>
+</resources>

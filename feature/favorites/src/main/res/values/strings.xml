@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="favorites_title">Favoriler</string>
+    <string name="favorites_load_error">Favoriler yüklenemedi</string>
+    <string name="no_favorites_title">Favori yok</string>
+    <string name="no_favorites_description">Beğendiğiniz haberleri favorilere ekleyin.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Favori uzay haberlerinizi ana ekranınızda görün</string>
+    <string name="widget_title">Favoriler</string>
+    <string name="widget_no_favorites">Henüz favori haber yok</string>
+</resources>

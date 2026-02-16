@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_title">Haber Ara</string>
+    <string name="search_hint">Aramak istediğiniz kelimeyi yazın</string>
+    <string name="search_error">Arama hatası</string>
+    <string name="no_results_title">Sonuç bulunamadı</string>
+    <string name="no_results_description">Farklı anahtar kelimeler deneyin.</string>
+</resources>

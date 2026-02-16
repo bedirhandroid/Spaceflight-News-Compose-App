@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="unknown_error">Bilinmeyen hata</string>
+    <string name="loading_error">Yükleme hatası</string>
+    <string name="retry">Tekrar Dene</string>
+    <string name="warning">Uyarı</string>
+    <string name="error_icon">Hata simgesi</string>
+
+    <!-- Favorites -->
+    <string name="add_to_favorites">Favorilere ekle</string>
+    <string name="remove_from_favorites">Favorilerden çıkar</string>
+    <string name="added_to_favorites">Favorilere eklendi</string>
+    <string name="removed_from_favorites">Favorilerden çıkarıldı</string>
+    <string name="an_error_occurred">Bir hata oluştu</string>
+
+    <!-- Navigation -->
+    <string name="back">Geri</string>
+    <string name="search">Ara</string>
+    <string name="favorites">Favoriler</string>
+    <string name="share">Paylaş</string>
+    <string name="clear">Temizle</string>
+</resources>
